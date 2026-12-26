@@ -1,4 +1,3 @@
-
 import os
 import asyncio
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -82,4 +81,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-  
+
